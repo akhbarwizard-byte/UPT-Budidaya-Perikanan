@@ -1,0 +1,10 @@
+{
+  "stocks":[
+    {"id":1,"komoditas":"Benih Nila","stok":12000,"harga":500,"lokasi":"UPT Pekanbaru","kualitas":"Grade A","lat":0.507,"lng":101.447},
+    {"id":2,"komoditas":"Benih Patin","stok":8000,"harga":700,"lokasi":"UPT Dumai","kualitas":"Grade B","lat":1.667,"lng":101.45},
+    {"id":3,"komoditas":"Benih Udang Vannamei","stok":5000,"harga":2500,"lokasi":"UPT Selatpanjang","kualitas":"Grade A","lat":0.966,"lng":102.75}
+  ],
+  "monev":{"produksi_target":100000,"produksi_real":85000,"pad_target":20000000,"pad_real":15000000,"last_update":"2025-09-18"},
+  "regulasi":[{"id":1,"judul":"Peraturan Gubernur Riau No. 5/2025","deskripsi":"Tentang Tata Kelola Budidaya Perikanan Ramah Lingkungan","tanggal":"2025-02-15"}],
+  "kegiatan":[{"id":1,"judul":"Pelatihan Budidaya Nila Berbasis Bioflok","deskripsi":"UPT menyelenggarakan pelatihan teknis budidaya Nila dengan metode bioflok bagi pembudidaya lokal.","tanggal":"2025-09-10","lokasi":"UPT Pekanbaru"}]
+}
